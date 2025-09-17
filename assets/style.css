@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp {
+    background-color: #1a1a2e;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #16213e;
+    border-right: 1px solid #0f3460;
+}
+
+[data-testid="stExpander"] {
+    border: 1px solid #0f3460;
+    border-radius: 10px;
+    background-color: #1e1e3f;
+}
+
+[data-testid="stExpander"] summary {
+    font-weight: 600;
+    color: #e94560;
+}
+
+.stButton>button {
+    border-radius: 8px;
+    border: 1px solid #e94560;
+    background-color: transparent;
+    color: #e94560;
+    transition: all 0.2s ease-in-out;
+}
+
+.stButton>button:hover {
+    border-color: #ffffff;
+    background-color: #e94560;
+    color: #ffffff;
+}
+
+.stButton>button[kind="primary"] {
+    background-color: #e94560;
+    color: #ffffff;
+}
+.stButton>button[kind="primary"]:hover {
+    background-color: #c73b52;
+    border-color: #c73b52;
+}
+
+.stDownloadButton>button {
+    border-radius: 8px;
+    border: 1px solid #57b894;
+    background-color: #57b894;
+    color: #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+
+.stDownloadButton>button:hover {
+    background-color: #4aa480;
+    border-color: #4aa480;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    background-color: #1e1e3f;
+    color: #a0a0c0;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background-color: #e94560;
+    color: white;
+    font-weight: 600;
+}
+
+[data-testid="stMetric"] {
+    background-color: #1e1e3f;
+    border: 1px solid #0f3460;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
